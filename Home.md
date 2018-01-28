@@ -1,9 +1,10 @@
-Welcome to the rails wiki!
-
 # Mac
+
     mac/install.sh
 
 # Amazon Linux 2 Docker
+
+Rails dev env based on Amazon Linux, including Node, Chrome, zsh etc.
 
 ## Build
 
